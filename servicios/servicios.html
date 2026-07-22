@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- SEO Básico -->
+    <meta name="description" content="Grupo Nova Perú S.A.C. ofrece soluciones tecnológicas integrales a medida para empresas y entidades, desarrollando e implementando sistemas según requerimientos técnicos.">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Grupo Nova Perú S.A.C.">
+
+    <!-- Keywords (opcional, pero no daña) -->
+    <meta name="keywords" content="soluciones tecnológicas integrales, proyectos tecnológicos, sistemas a medida, mantenimiento tecnológico, soporte técnico empresarial, infraestructura tecnológica, Perú, nova ayacucho, grupo nova s.a.c, grupo nova ayaucho, huamanga, EUDIS ANGELES ROMERO CALLE, huamanga grupo nova, gnp">
+
+    <!-- Open Graph (Facebook, WhatsApp, LinkedIn) -->
+    <meta property="og:title" content="Grupo Nova Perú S.A.C. | Soluciones Tecnológicas Integrales">
+    <meta property="og:description" content="Más de 15 años desarrollando e implementando soluciones tecnológicas integrales adaptadas a las necesidades de cada empresa o entidad.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://gnpsac.com/">
+    <meta property="og:image" content="../assets/portada/logo.png">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Grupo Nova Perú S.A.C. | Soluciones Tecnológicas Integrales">
+    <meta name="twitter:description" content="Especialistas en soluciones tecnológicas integrales desarrolladas según requerimiento.">
+    <meta name="twitter:image" content="../assets/portada/logo.png">
+
+    <!-- Favicon -->
+    <link rel="icon" href="../assets/logo.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="../assets/logo.ico">
+
+    <title>Servicios</title>
+        
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Swiper.js -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.js"></script>
+    
+    <!-- Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="../css/servicios.css">
+    <link rel="stylesheet" href="../css/nav.css">
+    <link rel="stylesheet" href="../css/footer.css">
+
+</head>
+<body>
+    
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">
+            <div class="logo-circle" id="menuToggle">
+                <i class="fas fa-shield-alt boton-nav-desktop"></i>
+                <i class="fa-solid fa-bars boton-nav-mobil"></i>
+            </div>
+            <span class="logo-text"><img src="../assets/portada/logo.png" width="240" alt=""></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="../index.html"><i class="fa-regular fa-house"></i> Inicio</a></li>
+            <li><a href="../servicios/servicios.html"><i class="fa-brands fa-servicestack"></i> Servicios</a></li>
+            <li><a href="#proyectos"><i class="fa-regular fa-file-lines"></i> Proyectos</a></li>
+            <li><a href="../nosotros/nosotros.html"><i class="fa-solid fa-users"></i> Nosotros</a></li>
+            <li><a href="../contacto/contacto.html"><i class="fa-regular fa-address-book"></i> Contactar</a></li>
+        </ul>
+    </nav>
+
+    <!-- MENÚ MÓVIL -->
+    <div class="menu-overlay" id="menuOverlay"></div>
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-header">
+            <h2 class="mobile-menu-title">Menú</h2>
+            <button class="close-menu" id="closeMenu">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <ul class="mobile-nav-links">
+            <li><a href="../index.html"><i class="fa-regular fa-house"></i> Inicio</a></li>
+            <li><a href="../servicios/servicios.html"><i class="fa-brands fa-servicestack"></i> Servicios</a></li>
+            <li><a href="#proyectos"><i class="fa-regular fa-file-lines"></i> Proyectos</a></li>
+            <li><a href="../nosotros/nosotros.html"><i class="fa-solid fa-users"></i> Nosotros</a></li>
+            <li><a href="../contacto/contacto.html"><i class="fa-regular fa-address-book"></i> Contactar</a></li>
+        </ul>
+    </div>
+
+    <!-- HTML SECCIÓN SERVICIOS -->
+    <section class="servicios" id="servicios">
+        <div class="servicios-contenedor">
+            <!-- Encabezado de Servicios -->
+            <div class="servicios-encabezado">
+                <span class="servicios-etiqueta">
+                    <i class="fas fa-star"></i>
+                    NUESTROS SERVICIOS
+                </span>
+                <h2 class="servicios-titulo">
+                    Soluciones <span class="servicios-resaltado">Integrales</span>
+                </h2>
+                <p class="servicios-descripcion">
+                    Implementamos soluciones tecnológicas integrales, adaptadas a las necesidades y requerimientos específicos de cada entidad o empresa.
+                </p>
+            </div>
+
+            <!-- Grid de Servicios -->
+            <div class="servicios-grid">
+                <!-- Servicio 1 -->
+                <div class="servicio-tarjeta">
+                    <div class="container-img-servicios">
+                        <img src="../assets/portada/instalacioncamaras.png" alt="Videovigilancia CCTV">
+                        <span class="servicio-numero">01</span>
+                    </div>
+                    <div class="servicio-insignia">MÁS POPULAR</div>
+                    <div class="servicio-contenido">
+                        <h3 class="servicio-titulo">Videovigilancia CCTV</h3>
+                        <p class="servicio-descripcion">
+                            Implementamos sistemas de video vigilancia, según los requerimientos de cada empresa o entidad, garantizando seguridad y monitoreo eficiente las 24 horas del día.
+                        </p>
+                        <a 
+                            href="https://wa.me/51994756655?text=Hola,%20he%20revisado%20los%20servicios%20que%20ofrecen%20en%20su%20p%C3%A1gina%20web%20y%20me%20gustar%C3%ADa%20recibir%20m%C3%A1s%20informaci%C3%B3n%20sobre%20la%20implementaci%C3%B3n%20de%20Videovigilancia%20CCTV."
+                            class="boton-servicio"
+                            target="_blank"
+                        >
+                            Más información
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Servicio 2 -->
+                <div class="servicio-tarjeta">
+                    <div class="container-img-servicios">
+                        <img src="../assets/portada/fibraoptica.png" alt="Fibra Óptica">
+                        <span class="servicio-numero">02</span>
+                    </div>
+                    <div class="servicio-insignia">MÁS POPULAR</div>
+                    <div class="servicio-contenido">
+                        <h3 class="servicio-titulo">Fibra Óptica</h3>
+                        <p class="servicio-descripcion">
+                            Implementamos redes de fibra óptica diseñadas a la medida de cada organización, de acuerdo con sus requerimientos, capacidad y proyección de crecimiento tecnológico.
+                        </p>
+                        <a 
+                            href="https://wa.me/51994756655?text=Hola,%20he%20revisado%20los%20servicios%20que%20ofrecen%20en%20su%20p%C3%A1gina%20web%20y%20me%20gustar%C3%ADa%20recibir%20m%C3%A1s%20informaci%C3%B3n%20sobre%20la%20implementaci%C3%B3n%20de%20fibra%20%C3%B3ptica."
+                            class="boton-servicio"
+                            target="_blank"
+                        >
+                            Más información
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+
+
+                    </div>
+                </div>
+
+                <!-- Servicio 3 -->
+                <div class="servicio-tarjeta">
+                    <div class="container-img-servicios">
+                        <img src="../assets/portada/matenimientocamaras.png" alt="Mantenimiento Técnico">
+                        <span class="servicio-numero">03</span>
+                    </div>
+                    <div class="servicio-insignia">MÁS POPULAR</div>
+                    <div class="servicio-contenido">
+                        <h3 class="servicio-titulo">Mantenimiento Técnico</h3>
+                        <p class="servicio-descripcion">
+                            Realizamos mantenimiento técnico conforme a los requerimientos de cada empresa o entidad, asegurando el óptimo funcionamiento continuo de sus sistemas de seguridad.
+                        </p>
+                        <a 
+                            href="https://wa.me/51994756655?text=Hola,%20he%20revisado%20los%20servicios%20que%20ofrecen%20en%20su%20p%C3%A1gina%20web%20y%20me%20gustar%C3%ADa%20recibir%20m%C3%A1s%20informaci%C3%B3n%20sobre%20el%20mantenimiento%20técnico"
+                            class="boton-servicio"
+                            target="_blank"
+                        >
+                            Más información
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                
+            </div>
+
+            <!-- CTA Final -->
+            <!-- <div class="servicios-cta">
+                <div class="servicios-cta-contenido">
+                    <h3 class="servicios-cta-titulo">¿Necesitas una solución personalizada?</h3>
+                    <p class="servicios-cta-texto">
+                        Nuestro equipo de expertos está listo para analizar tus necesidades 
+                        y diseñar la solución perfecta para tu empresa.
+                    </p>
+                    <a href="#contacto" class="boton-servicios-cta">
+                        <i class="fas fa-phone-alt"></i>
+                        Solicitar Consultoría Gratis
+                    </a>
+                </div>
+            </div> -->
+        </div>
+    </section>
+
+        <!-- WhatsApp Flotante -->
+    <a href="https://wa.me/994756655?text=Hola,%20necesito%20información" 
+    target="_blank" 
+    class="whatsapp-flotante"
+    aria-label="Contactar por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+        <!-- HTML FOOTER -->
+    <footer class="footer">
+        <!-- Newsletter CTA -->
+        <div class="footer-newsletter">
+            <div class="newsletter-contenido">
+                <div class="newsletter-texto">
+                    <div class="newsletter-icono">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3 class="newsletter-titulo">
+                        ¿Necesitas una Cotización?
+                    </h3>
+                    <p class="newsletter-descripcion">
+                        Déjanos tu correo y nuestro equipo se pondrá en contacto contigo 
+                        para ofrecerte la mejor solución para tu empresa.
+                    </p>
+                </div>
+                <div class="newsletter-formulario">
+                    <input 
+                        type="email" 
+                        class="newsletter-input" 
+                        placeholder="tu@email.com"
+                        required
+                    >
+                    <button class="newsletter-boton">
+                        Enviar
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Principal -->
+        <div class="footer-principal">
+            <div class="footer-grid">
+                <!-- Columna Empresa -->
+                <div class="footer-columna-empresa">
+                    <div class="footer-logo">
+                        <div class="footer-logo-circulo">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <span class="footer-logo-texto">GRUPO NOVA PERÚ</span>
+                    </div>
+                    <p class="footer-descripcion">
+                        Más de 15 años brindando soluciones tecnológicas integrales,
+                        desarrolladas según las necesidades de cada empresa o entidad,
+                        con tecnología de vanguardia y soporte especializado.
+                    </p>
+                    <div class="footer-redes-sociales">
+                        <a href="#" class="footer-red-social" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="footer-red-social" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="footer-red-social" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="footer-red-social" aria-label="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="#" class="footer-red-social" aria-label="YouTube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Columna Enlaces Rápidos -->
+                <div class="footer-columna">
+                    <h4 class="footer-columna-titulo">Enlaces Rápidos</h4>
+                    <ul class="footer-enlaces">
+                        <li>
+                            <a href="../index.html" class="footer-enlace">
+                                <i class="fas fa-chevron-right"></i>
+                                Inicio
+                            </a>
+                        </li>
+                        <li>
+                            <a href="../servicios/servicios.html" class="footer-enlace">
+                                <i class="fas fa-chevron-right"></i>
+                                Servicios
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#proyectos" class="footer-enlace">
+                                <i class="fas fa-chevron-right"></i>
+                                Proyectos
+                            </a>
+                        </li>
+                        <li>
+                            <a href="../nosotros/nosotros.html" class="footer-enlace">
+                                <i class="fas fa-chevron-right"></i>
+                                Nosotros
+                            </a>
+                        </li>
+                        <li>
+                            <a href="../contacto/contacto.html" class="footer-enlace">
+                                <i class="fas fa-chevron-right"></i>
+                                Contacto
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Columna Servicios -->
+                <div class="footer-columna">
+                    <h4 class="footer-columna-titulo">Soluciones</h4>
+                    <ul class="footer-enlaces">
+                        <li>
+                            <a href="#servicios" class="footer-enlace">
+                                <i class="fas fa-chevron-right"></i>
+                                Soluciones tecnológicas
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#servicios" class="footer-enlace">
+                                <i class="fas fa-chevron-right"></i>
+                                Según requerimiento
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#servicios" class="footer-enlace">
+                                <i class="fas fa-chevron-right"></i>
+                                Proyectos a medida
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#servicios" class="footer-enlace">
+                                <i class="fas fa-chevron-right"></i>
+                               Mantenimiento y soporte
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#servicios" class="footer-enlace">
+                                <i class="fas fa-chevron-right"></i>
+                                Asesoría especializada
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Columna Contacto -->
+                <div class="footer-columna">
+                    <h4 class="footer-columna-titulo">Contacto</h4>
+                    <div class="footer-contacto-item">
+                        <div class="footer-contacto-icono">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="footer-contacto-texto">
+                            <strong>Dirección</strong>
+                            Mza. J2 Lote. 05 A.H. Covadonga Ayacucho - Huamanga - Ayacucho
+                        </div>
+                    </div>
+                    <div class="footer-contacto-item">
+                        <div class="footer-contacto-icono">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="footer-contacto-texto">
+                            <strong>Teléfono</strong>
+                            +51 994 756 655
+                        </div>
+                    </div>
+                    <div class="footer-contacto-item">
+                        <div class="footer-contacto-icono">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="footer-contacto-texto">
+                            <strong>Email</strong>
+                            ventas@gnpsac.com
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="footer-bottom-contenido">
+                <div class="footer-copyright">
+                    &copy; 2026 <a href="#">Grupo Nova Perú S.A.C.</a> Todos los derechos reservados.
+                </div>
+                <ul class="footer-enlaces-legales">
+                    <li><a href="#">Política de Privacidad</a></li>
+                    <li><a href="#">Términos y Condiciones</a></li>
+                    <li><a href="#">Cookies</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón Scroll to Top -->
+    <button class="scroll-to-top" id="scrollToTop" aria-label="Volver arriba">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="../js/nav.js"></script>
+    <script src="../js/servicios.js"></script>
+    <script src="../js/footer.js"></script>
+</body>
+</html>

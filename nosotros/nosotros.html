@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+            <!-- SEO Básico -->
+    <meta name="description" content="Grupo Nova Perú S.A.C. ofrece soluciones tecnológicas integrales a medida para empresas y entidades, desarrollando e implementando sistemas según requerimientos técnicos.">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Grupo Nova Perú S.A.C.">
+
+    <!-- Keywords (opcional, pero no daña) -->
+    <meta name="keywords" content="soluciones tecnológicas integrales, proyectos tecnológicos, sistemas a medida, mantenimiento tecnológico, soporte técnico empresarial, infraestructura tecnológica, Perú, nova ayacucho, grupo nova s.a.c, grupo nova ayaucho, huamanga, EUDIS ANGELES ROMERO CALLE, huamanga grupo nova, gnp">
+
+    <!-- Open Graph (Facebook, WhatsApp, LinkedIn) -->
+    <meta property="og:title" content="Grupo Nova Perú S.A.C. | Soluciones Tecnológicas Integrales">
+    <meta property="og:description" content="Más de 15 años desarrollando e implementando soluciones tecnológicas integrales adaptadas a las necesidades de cada empresa o entidad.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://gnpsac.com/">
+    <meta property="og:image" content="../assets/portada/logo.png">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Grupo Nova Perú S.A.C. | Soluciones Tecnológicas Integrales">
+    <meta name="twitter:description" content="Especialistas en soluciones tecnológicas integrales desarrolladas según requerimiento.">
+    <meta name="twitter:image" content="../assets/portada/logo.png">
+
+    <!-- Favicon -->
+    <link rel="icon" href="../assets/logo.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="../assets/logo.ico">
+
+    <title>Nosotros</title>
+     <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Swiper.js -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.js"></script>
+    
+    <!-- Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="../css/nav.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/nosotros.css">
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">
+            <div class="logo-circle" id="menuToggle">
+                <i class="fas fa-shield-alt boton-nav-desktop"></i>
+                <i class="fa-solid fa-bars boton-nav-mobil"></i>
+            </div>
+            <span class="logo-text"><img src="../assets/portada/logo.png" width="240" alt=""></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="../index.html"><i class="fa-regular fa-house"></i> Inicio</a></li>
+            <li><a href="../servicios/servicios.html"><i class="fa-brands fa-servicestack"></i> Servicios</a></li>
+            <li><a href="#proyectos"><i class="fa-regular fa-file-lines"></i> Proyectos</a></li>
+            <li><a href="../nosotros/nosotros.html"><i class="fa-solid fa-users"></i> Nosotros</a></li>
+            <li><a href="../contacto/contacto.html"><i class="fa-regular fa-address-book"></i> Contactar</a></li>
+        </ul>
+    </nav>
+
+    <!-- MENÚ MÓVIL -->
+    <div class="menu-overlay" id="menuOverlay"></div>
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-header">
+            <h2 class="mobile-menu-title">Menú</h2>
+            <button class="close-menu" id="closeMenu">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <ul class="mobile-nav-links">
+            <li><a href="../index.html"><i class="fa-regular fa-house"></i> Inicio</a></li>
+            <li><a href="../servicios/servicios.html"><i class="fa-brands fa-servicestack"></i> Servicios</a></li>
+            <li><a href="#proyectos"><i class="fa-regular fa-file-lines"></i> Proyectos</a></li>
+            <li><a href="../nosotros/nosotros.html"><i class="fa-solid fa-users"></i> Nosotros</a></li>
+            <li><a href="../contacto/contacto.html"><i class="fa-regular fa-address-book"></i> Contactar</a></li>
+        </ul>
+    </div>
+
+    <!-- HTML SECCIÓN NOSOTROS -->
+    <section class="nosotros" id="nosotros">
+        <div class="nosotros-contenedor">
+            <!-- Encabezado -->
+            <div class="nosotros-encabezado">
+                <span class="nosotros-etiqueta">
+                    <i class="fas fa-users"></i>
+                    CONÓCENOS
+                </span>
+                <h2 class="nosotros-titulo">
+                    Sobre <span class="nosotros-resaltado">Nosotros</span>
+                </h2>
+                <p class="nosotros-descripcion">
+                    Somos un equipo de profesionales comprometidos con el desarrollo e implementación
+                    de soluciones tecnológicas integrales, adaptadas a las necesidades de cada empresa o entidad.
+                </p>
+            </div>
+
+            <!-- Historia (Imagen + Texto) -->
+            <div class="nosotros-historia">
+                <div class="nosotros-historia-imagen">
+                    <img src="../assets/nosotros/equipo.png" alt="Historia Grupo Nova Perú">
+                </div>
+                <div class="nosotros-historia-contenido">
+                   <h3 class="nosotros-historia-titulo">
+                        Más de 15 años de experiencia
+                    </h3>
+
+                    <p class="nosotros-historia-texto">
+                        Desde nuestra fundación en 2010, Grupo Nova Perú S.A.C. se ha consolidado
+                        como una empresa especializada en el desarrollo e implementación de
+                        soluciones tecnológicas integrales a nivel nacional. Iniciamos con un
+                        equipo pequeño, pero con una visión clara: ofrecer tecnología de calidad
+                        adaptada a las necesidades de cada cliente.
+                    </p>
+
+                    <p class="nosotros-historia-texto">
+                        A lo largo de los años, hemos crecido junto a nuestros clientes, ejecutando
+                        numerosos proyectos en sectores comercial, industrial, institucional y
+                        residencial. Nuestra experiencia y compromiso nos han convertido en un
+                        socio estratégico para empresas y entidades que buscan soluciones confiables,
+                        eficientes y a la medida.
+                    </p>
+
+                    <ul class="nosotros-historia-lista">
+                        <li>
+                            <i class="fas fa-calendar-check"></i>
+                            <strong>Fundados en 2010</strong>
+                        </li>
+                        <li>
+                            <i class="fas fa-trophy"></i>
+                            <strong>Certificaciones Oficiales</strong>
+                        </li>
+                        <li>
+                            <i class="fas fa-users"></i>
+                            <strong>Profesionales</strong>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Misión y Visión -->
+            <div class="nosotros-mision-vision">
+                <!-- Misión -->
+                <div class="mision-vision-tarjeta">
+                    <div class="mision-vision-icono">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3 class="mision-vision-titulo">NUESTRA MISIÓN</h3>
+                    <p class="mision-vision-texto">
+                        Proporcionar soluciones tecnológicas integrales, desarrolladas según las
+                        necesidades de cada empresa o entidad, mediante el uso de tecnología de
+                        vanguardia, un servicio personalizado y soporte técnico especializado,
+                        contribuyendo al crecimiento y eficiencia de nuestros clientes.
+                    </p>
+                </div>
+
+                <!-- Visión -->
+                <div class="mision-vision-tarjeta">
+                    <div class="mision-vision-icono">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3 class="mision-vision-titulo">NUESTRA VISIÓN</h3>
+                    <p class="mision-vision-texto">
+                        Ser una empresa referente en el desarrollo e implementación de soluciones
+                        tecnológicas integrales a nivel nacional e internacional, reconocida por
+                        su innovación, calidad, confiabilidad y compromiso con la satisfacción
+                        de nuestros clientes.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Valores -->
+            <div class="nosotros-valores">
+                <div class="nosotros-valores-encabezado">
+                    <h3 class="nosotros-valores-titulo">Nuestros Valores</h3>
+                    <p class="nosotros-valores-subtitulo">
+                        Principios que guían nuestro trabajo diario y relación con clientes
+                    </p>
+                </div>
+                <div class="nosotros-valores-grid">
+                    <!-- Valor 1 -->
+                    <div class="valor-item">
+                        <div class="valor-icono">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h4 class="valor-titulo">Confiabilidad</h4>
+                        <p class="valor-descripcion">
+                            Cumplimos nuestros compromisos con responsabilidad y 
+                            transparencia en cada proyecto.
+                        </p>
+                    </div>
+
+                    <!-- Valor 2 -->
+                    <div class="valor-item">
+                        <div class="valor-icono">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h4 class="valor-titulo">Innovación</h4>
+                        <p class="valor-descripcion">
+                            Implementamos las últimas tecnologías para ofrecer 
+                            soluciones de vanguardia.
+                        </p>
+                    </div>
+
+                    <!-- Valor 3 -->
+                    <div class="valor-item">
+                        <div class="valor-icono">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h4 class="valor-titulo">Excelencia</h4>
+                        <p class="valor-descripcion">
+                            Buscamos la calidad superior en cada instalación y 
+                            servicio que brindamos.
+                        </p>
+                    </div>
+
+                    <!-- Valor 4 -->
+                    <div class="valor-item">
+                        <div class="valor-icono">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h4 class="valor-titulo">Compromiso</h4>
+                        <p class="valor-descripcion">
+                            Estamos dedicados al éxito y satisfacción de cada 
+                            uno de nuestros clientes.
+                        </p>
+                    </div>
+
+                    <!-- Valor 5 -->
+                    <div class="valor-item">
+                        <div class="valor-icono">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h4 class="valor-titulo">Integridad</h4>
+                        <p class="valor-descripcion">
+                            Actuamos con honestidad y ética profesional en 
+                            todas nuestras relaciones.
+                        </p>
+                    </div>
+
+                    <!-- Valor 6 -->
+                    <div class="valor-item">
+                        <div class="valor-icono">
+                            <i class="fas fa-user-friends"></i>
+                        </div>
+                        <h4 class="valor-titulo">Trabajo en Equipo</h4>
+                        <p class="valor-descripcion">
+                            Colaboramos unidos para alcanzar objetivos comunes 
+                            y superar expectativas.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CTA Final -->
+            <!-- <div class="nosotros-cta">
+                <div class="nosotros-cta-contenido">
+                    <h3 class="nosotros-cta-titulo">
+                        ¿Listo para Trabajar con Nosotros?
+                    </h3>
+                    <p class="nosotros-cta-texto">
+                        Únete a las +200 empresas que confían en nuestra experiencia y profesionalismo. 
+                        Permítenos ser tu socio estratégico en seguridad.
+                    </p>
+                    <div class="nosotros-cta-botones">
+                        <a href="#contacto" class="boton-nosotros-cta">
+                            <i class="fas fa-envelope"></i>
+                            Solicitar Cotización
+                        </a>
+                        <a href="#proyectos" class="boton-nosotros-cta boton-nosotros-secondary">
+                            <i class="fas fa-folder-open"></i>
+                            Ver Proyectos
+                        </a>
+                    </div>
+                </div>
+            </div> -->
+        </div>
+    </section>
+
+        <!-- HTML FOOTER -->
+    <footer class="footer">
+        <!-- Newsletter CTA -->
+        <div class="footer-newsletter">
+            <div class="newsletter-contenido">
+                <div class="newsletter-texto">
+                    <div class="newsletter-icono">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3 class="newsletter-titulo">
+                        ¿Necesitas una Cotización?
+                    </h3>
+                    <p class="newsletter-descripcion">
+                        Déjanos tu correo y nuestro equipo se pondrá en contacto contigo 
+                        para ofrecerte la mejor solución para tu empresa.
+                    </p>
+                </div>
+                <div class="newsletter-formulario">
+                    <input 
+                        type="email" 
+                        class="newsletter-input" 
+                        placeholder="tu@email.com"
+                        required
+                    >
+                    <button class="newsletter-boton">
+                        Enviar
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Principal -->
+        <div class="footer-principal">
+            <div class="footer-grid">
+                <!-- Columna Empresa -->
+                <div class="footer-columna-empresa">
+                    <div class="footer-logo">
+                        <div class="footer-logo-circulo">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <span class="footer-logo-texto">GRUPO NOVA PERÚ</span>
+                    </div>
+                    <p class="footer-descripcion">
+                        Más de 15 años brindando soluciones tecnológicas integrales,
+                        desarrolladas según las necesidades de cada empresa o entidad,
+                        con tecnología de vanguardia y soporte especializado.
+                    </p>
+                    <div class="footer-redes-sociales">
+                        <a href="#" class="footer-red-social" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="footer-red-social" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="footer-red-social" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="footer-red-social" aria-label="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="#" class="footer-red-social" aria-label="YouTube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Columna Enlaces Rápidos -->
+                <div class="footer-columna">
+                    <h4 class="footer-columna-titulo">Enlaces Rápidos</h4>
+                    <ul class="footer-enlaces">
+                        <li>
+                            <a href="../index.html" class="footer-enlace">
+                                <i class="fas fa-chevron-right"></i>
+                                Inicio
+                            </a>
+                        </li>
+                        <li>
+                            <a href="../servicios/servicios.html" class="footer-enlace">
+                                <i class="fas fa-chevron-right"></i>
+                                Servicios
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#proyectos" class="footer-enlace">
+                                <i class="fas fa-chevron-right"></i>
+                                Proyectos
+                            </a>
+                        </li>
+                        <li>
+                            <a href="../nosotros/nosotros.html" class="footer-enlace">
+                                <i class="fas fa-chevron-right"></i>
+                                Nosotros
+                            </a>
+                        </li>
+                        <li>
+                            <a href="../contacto/contacto.html" class="footer-enlace">
+                                <i class="fas fa-chevron-right"></i>
+                                Contacto
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Columna Servicios -->
+                <div class="footer-columna">
+                    <h4 class="footer-columna-titulo">Soluciones</h4>
+                    <ul class="footer-enlaces">
+                        <li>
+                            <a href="#servicios" class="footer-enlace">
+                                <i class="fas fa-chevron-right"></i>
+                                Soluciones tecnológicas
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#servicios" class="footer-enlace">
+                                <i class="fas fa-chevron-right"></i>
+                                Según requerimiento
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#servicios" class="footer-enlace">
+                                <i class="fas fa-chevron-right"></i>
+                                Proyectos a medida
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#servicios" class="footer-enlace">
+                                <i class="fas fa-chevron-right"></i>
+                               Mantenimiento y soporte
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#servicios" class="footer-enlace">
+                                <i class="fas fa-chevron-right"></i>
+                                Asesoría especializada
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Columna Contacto -->
+                <div class="footer-columna">
+                    <h4 class="footer-columna-titulo">Contacto</h4>
+                    <div class="footer-contacto-item">
+                        <div class="footer-contacto-icono">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="footer-contacto-texto">
+                            <strong>Dirección</strong>
+                            Mza. J2 Lote. 05 A.H. Covadonga Ayacucho - Huamanga - Ayacucho
+                        </div>
+                    </div>
+                    <div class="footer-contacto-item">
+                        <div class="footer-contacto-icono">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="footer-contacto-texto">
+                            <strong>Teléfono</strong>
+                            +51 994 756 655
+                        </div>
+                    </div>
+                    <div class="footer-contacto-item">
+                        <div class="footer-contacto-icono">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="footer-contacto-texto">
+                            <strong>Email</strong>
+                            ventas@gnpsac.com
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="footer-bottom-contenido">
+                <div class="footer-copyright">
+                    &copy; 2026 <a href="#">Grupo Nova Perú S.A.C.</a> Todos los derechos reservados.
+                </div>
+                <ul class="footer-enlaces-legales">
+                    <li><a href="#">Política de Privacidad</a></li>
+                    <li><a href="#">Términos y Condiciones</a></li>
+                    <li><a href="#">Cookies</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+        <!-- WhatsApp Flotante -->
+    <a href="https://wa.me/994756655?text=Hola,%20necesito%20información" 
+    target="_blank" 
+    class="whatsapp-flotante"
+    aria-label="Contactar por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Botón Scroll to Top -->
+    <button class="scroll-to-top" id="scrollToTop" aria-label="Volver arriba">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="../js/nav.js"></script>
+    <script src="../js/footer.js"></script>
+    <script src="../js/nosotros.js"></script>
+</body>
+</html>

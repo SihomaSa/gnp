@@ -1,0 +1,651 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #A008B2;
+    --primary-dark: #7A0689;
+    --primary-light: #C844D4;
+    --accent: #E040FB;
+}
+
+body {
+    font-family: 'Sora', sans-serif;
+    overflow-x: hidden;
+    background: #ffffff;
+    color: #1a1a1a;
+}
+
+.nosotros {
+    padding: 8rem 5% 4rem;
+    background: linear-gradient(135deg, #faf5ff 0%, #ffffff 50%, #f3e8ff 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.nosotros::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background:
+        radial-gradient(circle at 25% 35%, rgba(160, 8, 178, 0.04) 0%, transparent 50%),
+        radial-gradient(circle at 75% 65%, rgba(224, 64, 251, 0.04) 0%, transparent 50%);
+    pointer-events: none;
+}
+
+.nosotros-contenedor {
+    max-width: 1400px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 10;
+}
+
+/* Encabezado */
+.nosotros-encabezado {
+    text-align: center;
+    margin-bottom: 5rem;
+    opacity: 0;
+    transform: translateY(50px);
+}
+
+.nosotros-etiqueta {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.6rem 1.5rem;
+    background: white;
+    border-radius: 50px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 1.5rem;
+    box-shadow: 0 4px 16px rgba(160, 8, 178, 0.15);
+    border: 1px solid rgba(160, 8, 178, 0.2);
+}
+
+.nosotros-etiqueta i {
+    color: var(--accent);
+}
+
+.nosotros-titulo {
+    font-size: 2.5rem;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 1.5rem;
+    color: #1a1a1a;
+    letter-spacing: -2px;
+}
+
+.nosotros-resaltado {
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    position: relative;
+}
+
+.nosotros-descripcion {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: #666;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Sección Historia (Imagen + Texto) */
+.nosotros-historia {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: center;
+    margin-bottom: 8rem;
+    opacity: 0;
+    transform: translateY(50px);
+}
+
+.nosotros-historia-imagen {
+    position: relative;
+    border-radius: 30px;
+    overflow: hidden;
+    box-shadow: 0 30px 80px rgba(160, 8, 178, 0.15);
+}
+
+.nosotros-historia-imagen::before {
+    content: '';
+    position: absolute;
+    top: -20px;
+    left: -20px;
+    width: calc(100% + 40px);
+    height: calc(100% + 40px);
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+    border-radius: 30px;
+    z-index: -1;
+}
+
+.nosotros-historia-imagen img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 30px;
+    transition: transform 0.5s ease;
+}
+
+.nosotros-historia-imagen:hover img {
+    transform: scale(1.05);
+}
+
+.nosotros-historia-contenido {
+    padding: 2rem;
+}
+
+.nosotros-historia-titulo {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #1a1a1a;
+    margin-bottom: 1.5rem;
+    line-height: 1.2;
+}
+
+.nosotros-historia-texto {
+    font-size: 1.05rem;
+    line-height: 1.9;
+    color: #666;
+    margin-bottom: 1.5rem;
+    text-align: justify;
+}
+
+.nosotros-historia-lista {
+    list-style: none;
+    margin-top: 2rem;
+}
+
+.nosotros-historia-lista li {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 0;
+    font-size: 1.05rem;
+    color: #555;
+    border-bottom: 2px solid rgba(160, 8, 178, 0.1);
+}
+
+.nosotros-historia-lista li:last-child {
+    border-bottom: none;
+}
+
+.nosotros-historia-lista i {
+    width: 45px;
+    height: 45px;
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.2rem;
+    flex-shrink: 0;
+}
+
+/* Sección Misión y Visión */
+.nosotros-mision-vision {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    margin-bottom: 8rem;
+    opacity: 0;
+    transform: translateY(50px);
+}
+
+.mision-vision-tarjeta {
+    background: white;
+    padding: 4rem 3rem;
+    border-radius: 30px;
+    position: relative;
+    border: 2px solid rgba(160, 8, 178, 0.1);
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    overflow: hidden;
+}
+
+.mision-vision-tarjeta::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(160, 8, 178, 0.03), rgba(224, 64, 251, 0.03));
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+.mision-vision-tarjeta:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 30px 80px rgba(160, 8, 178, 0.2);
+    border-color: var(--primary);
+}
+
+.mision-vision-tarjeta:hover::before {
+    opacity: 1;
+}
+
+.mision-vision-icono {
+    width: 100px;
+    height: 100px;
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 2rem;
+    position: relative;
+    transition: all 0.5s ease;
+}
+
+.mision-vision-tarjeta:hover .mision-vision-icono {
+    transform: rotate(10deg) scale(1.1);
+}
+
+.mision-vision-icono::before {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+    border-radius: 25px;
+    filter: blur(25px);
+    opacity: 0.5;
+    z-index: -1;
+}
+
+.mision-vision-icono i {
+    color: white;
+    font-size: 3.5rem;
+}
+
+.mision-vision-titulo {
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: #1a1a1a;
+    margin-bottom: 1.5rem;
+    position: relative;
+    z-index: 2;
+}
+
+.mision-vision-texto {
+    font-size: 1.05rem;
+    line-height: 1.9;
+    color: #666;
+    position: relative;
+    z-index: 2;
+    text-align: justify;
+}
+
+/* Sección Valores */
+.nosotros-valores {
+    margin-bottom: 8rem;
+    opacity: 0;
+    transform: translateY(50px);
+}
+
+.nosotros-valores-encabezado {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.nosotros-valores-titulo {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #1a1a1a;
+    margin-bottom: 1rem;
+}
+
+.nosotros-valores-subtitulo {
+    font-size: 1.1rem;
+    color: #666;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.nosotros-valores-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2.5rem;
+}
+
+.valor-item {
+    text-align: center;
+    padding: 3rem 2rem;
+    background: white;
+    border-radius: 25px;
+    border: 2px solid rgba(160, 8, 178, 0.1);
+    transition: all 0.5s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.valor-item::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(160, 8, 178, 0.05), rgba(224, 64, 251, 0.05));
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+.valor-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 60px rgba(160, 8, 178, 0.2);
+    border-color: var(--primary);
+}
+
+.valor-item:hover::before {
+    opacity: 1;
+}
+
+.valor-icono {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, rgba(160, 8, 178, 0.1), rgba(224, 64, 251, 0.1));
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.5rem;
+    position: relative;
+    z-index: 2;
+    transition: all 0.5s ease;
+}
+
+.valor-item:hover .valor-icono {
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+    transform: scale(1.1) rotate(5deg);
+}
+
+.valor-icono i {
+    font-size: 2.5rem;
+    color: var(--primary);
+    transition: color 0.5s ease;
+}
+
+.valor-item:hover .valor-icono i {
+    color: white;
+}
+
+.valor-titulo {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 0.8rem;
+    position: relative;
+    z-index: 2;
+}
+
+.valor-descripcion {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: #666;
+    position: relative;
+    z-index: 2;
+}
+
+/* Sección CTA Final */
+.nosotros-cta {
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+    padding: 5rem 4rem;
+    border-radius: 40px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    opacity: 0;
+    transform: scale(0.95);
+}
+
+.nosotros-cta::before {
+    content: '';
+    position: absolute;
+    top: -40%;
+    right: -15%;
+    width: 500px;
+    height: 500px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+}
+
+.nosotros-cta::after {
+    content: '';
+    position: absolute;
+    bottom: -40%;
+    left: -15%;
+    width: 400px;
+    height: 400px;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 50%;
+}
+
+.nosotros-cta-contenido {
+    position: relative;
+    z-index: 10;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.nosotros-cta-titulo {
+    font-size: 3rem;
+    font-weight: 800;
+    color: white;
+    margin-bottom: 1.5rem;
+    line-height: 1.2;
+}
+
+.nosotros-cta-texto {
+    font-size: 1.2rem;
+    color: rgba(255, 255, 255, 0.95);
+    margin-bottom: 3rem;
+    line-height: 1.8;
+}
+
+.nosotros-cta-botones {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.boton-nosotros-cta {
+    padding: 1.4rem 3rem;
+    background: white;
+    color: var(--primary);
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 1rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.boton-nosotros-cta:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+.boton-nosotros-secondary {
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    color: white;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.boton-nosotros-secondary:hover {
+    background: rgba(255, 255, 255, 0.3);
+    border-color: white;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .nosotros-historia {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+
+    .nosotros-historia-imagen {
+        order: 1;
+    }
+
+    .nosotros-historia-contenido {
+        order: 2;
+    }
+}
+
+@media (max-width: 768px) {
+    .nosotros {
+        padding: 5rem 5% 3rem;
+    }
+
+    .nosotros-titulo {
+        font-size: 2.5rem;
+        letter-spacing: -1px;
+    }
+
+    .nosotros-descripcion {
+        font-size: 1rem;
+    }
+
+    .nosotros-historia {
+        margin-bottom: 5rem;
+    }
+
+    .nosotros-historia-imagen img {
+        height: 350px;
+    }
+
+    .nosotros-historia-titulo {
+        font-size: 2rem;
+    }
+
+    .nosotros-mision-vision {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        margin-bottom: 5rem;
+    }
+
+    .mision-vision-tarjeta {
+        padding: 3rem 2rem;
+    }
+
+    .mision-vision-icono {
+        width: 80px;
+        height: 80px;
+    }
+
+    .mision-vision-icono i {
+        font-size: 2.8rem;
+    }
+
+    .nosotros-valores {
+        margin-bottom: 5rem;
+    }
+
+    .nosotros-valores-titulo {
+        font-size: 2.2rem;
+    }
+
+    .nosotros-valores-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .nosotros-cta {
+        padding: 4rem 2rem;
+        border-radius: 30px;
+    }
+
+    .nosotros-cta-titulo {
+        font-size: 2.2rem;
+    }
+
+    .nosotros-cta-texto {
+        font-size: 1rem;
+    }
+
+    .nosotros-cta-botones {
+        flex-direction: column;
+    }
+
+    .boton-nosotros-cta {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .nosotros-titulo {
+        font-size: 2rem;
+    }
+
+    .nosotros-historia-imagen img {
+        height: 280px;
+    }
+
+    .nosotros-historia-titulo {
+        font-size: 1.6rem;
+    }
+
+    .mision-vision-titulo {
+        font-size: 1.6rem;
+    }
+
+    .nosotros-cta-titulo {
+        font-size: 1.8rem;
+    }
+
+    .valor-item {
+        padding: 2.5rem 1.5rem;
+    }
+}
+
+
+/* WhatsApp Flotante */
+.whatsapp-flotante {
+    position: fixed;
+    bottom: 2rem;
+    left: 2rem;
+    width: 65px;
+    height: 65px;
+    background: #25D366;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 2rem;
+    cursor: pointer;
+    z-index: 1000;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 24px rgba(37, 211, 102, 0.4);
+    animation: pulse-whatsapp 2s ease-in-out infinite;
+}
+
+.whatsapp-flotante:hover {
+    transform: scale(1.1);
+    box-shadow: 0 12px 32px rgba(37, 211, 102, 0.6);
+}
+
+@media (max-width: 768px) {
+    .whatsapp-flotante {
+        width: 60px;
+        height: 60px;
+        font-size: 1.8rem;
+        bottom: 1.5rem;
+        left: 1.5rem;
+    }
+}
